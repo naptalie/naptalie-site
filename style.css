@@ -1,0 +1,376 @@
+/* BRUTALIST DESIGN - RAW, FUNCTIONAL, HONEST */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #000000;
+    --white: #FFFFFF;
+    --gray: #808080;
+    --light-gray: #D3D3D3;
+    --accent: #FF0000;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 40px 20px;
+    border-bottom: 8px solid var(--black);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border: 4px solid var(--white);
+    display: inline-block;
+    padding: 20px 40px;
+}
+
+.contact-info {
+    font-size: 1rem;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+.contact-info a {
+    color: var(--white);
+    text-decoration: none;
+    border-bottom: 2px solid var(--white);
+    padding-bottom: 2px;
+    transition: all 0.2s;
+}
+
+.contact-info a:hover {
+    background-color: var(--white);
+    color: var(--black);
+    padding: 4px 8px;
+    margin: 0 -8px;
+    border-bottom: none;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+section {
+    padding: 60px 40px;
+    border-bottom: 4px solid var(--black);
+}
+
+section:nth-child(even) {
+    background-color: var(--light-gray);
+}
+
+section:nth-child(odd) {
+    background-color: var(--white);
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-left: 12px solid var(--black);
+    padding-left: 20px;
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h4 {
+    font-size: 1.1rem;
+    font-weight: normal;
+    margin: 10px 0 20px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* EXPERIENCE */
+.job, .education-item {
+    margin-bottom: 40px;
+    border: 3px solid var(--black);
+    padding: 30px;
+    background-color: var(--white);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.date {
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    border: 2px solid var(--black);
+    padding: 5px 15px;
+    background-color: var(--black);
+    color: var(--white);
+}
+
+ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+ul li {
+    padding-left: 30px;
+    margin-bottom: 12px;
+    position: relative;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+ul li:before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.skill-category {
+    border: 3px solid var(--black);
+    padding: 20px;
+    background-color: var(--white);
+}
+
+.skill-category h4 {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    border-bottom: 2px solid var(--black);
+    padding-bottom: 8px;
+}
+
+.skill-category p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* CONTACT FORM */
+#contact {
+    background-color: var(--black) !important;
+    color: var(--white);
+}
+
+#contact h2 {
+    border-left-color: var(--white);
+    color: var(--white);
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 4px solid var(--white);
+    background-color: var(--black);
+    color: var(--white);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    background-color: var(--white);
+    color: var(--black);
+    border-color: var(--accent);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+button[type="submit"] {
+    background-color: var(--white);
+    color: var(--black);
+    border: 4px solid var(--white);
+    padding: 20px 60px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+#form-status {
+    margin-top: 20px;
+    padding: 15px;
+    font-weight: bold;
+    text-align: center;
+    border: 3px solid var(--white);
+    display: none;
+}
+
+#form-status.success {
+    background-color: #00FF00;
+    color: var(--black);
+    display: block;
+}
+
+#form-status.error {
+    background-color: var(--accent);
+    color: var(--white);
+    display: block;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 8px solid var(--black);
+}
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.brutalist-notice {
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-top: 20px;
+    border: 2px solid var(--white);
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+        padding: 15px 20px;
+        letter-spacing: 2px;
+    }
+
+    .contact-info {
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        letter-spacing: 2px;
+    }
+
+    .job-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    button[type="submit"] {
+        padding: 15px 40px;
+        font-size: 1rem;
+        width: 100%;
+    }
+}
+
+/* PRINT STYLES */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    section {
+        page-break-inside: avoid;
+        border-bottom: 2px solid black;
+    }
+
+    #contact {
+        display: none;
+    }
+
+    a {
+        text-decoration: underline;
+        color: black;
+    }
+}
